@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="McQueen Mechanic">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e63946"/><stop offset="1" stop-color="#9d0208"/></linearGradient></defs>
+  <rect x="6" y="6" width="108" height="108" rx="24" fill="url(#g)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round">
+    <path d="M34 78l14-26h24l14 26"/>
+    <path d="M26 78h68"/>
+  </g>
+  <circle cx="40" cy="86" r="8" fill="#ffffff"/><circle cx="80" cy="86" r="8" fill="#ffffff"/>
+  <circle cx="60" cy="42" r="6" fill="#ffd60a"/>
+</svg>
